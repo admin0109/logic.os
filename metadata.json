@@ -1,0 +1,6 @@
+{
+  "name": "Mantiqiy Topishmoqlar",
+  "description": "Interaktiv mantiqiy topishmoqlar va boshqotirmalar platformasi. Glassmorphism dizayni va ballar tizimi bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
